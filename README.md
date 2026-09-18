@@ -87,21 +87,19 @@ The release gate requires exactly 100 percent statement and branch coverage. Hos
 
 ## Documents
 
-- [Root Architecture](ARCHITECTURE.md)
-- [Agent Development Contract](CLAUDE.md)
-- [Changelog](CHANGELOG.md)
-- [Product Requirements](docs/product/PRD.md)
-- [Technical Requirements](docs/technical/TRD.md)
-- [Calculation Rules](docs/technical/CALCULATION.md)
-- [Standalone and MSA Modularity](docs/technical/MODULARITY.md)
-- [Interpretation Operations](docs/operations/NIM.md)
-- [Operations Runbook](docs/operations/RUNBOOK.md)
-- [Hourly NVIDIA NIM Product Development](docs/operations/HOURLY_NIM_PRODUCT_DEVELOPMENT.md)
-- [Hourly NIM/OpenCode Evidence Doctoring](docs/doctoring/hourly-nim-opencode-development.md)
-- [APA 7th Standards and Research References](docs/standards/REFERENCES.md)
-- [Standards Traceability](docs/standards/TRACEABILITY.md)
-- [UML and Architecture](docs/uml/architecture.md)
-- [Security Policy](SECURITY.md)
+- [Root Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/main/ARCHITECTURE.md)
+- [Agent Development Contract](https://github.com/ContextualWisdomLab/four-pillars/blob/main/CLAUDE.md)
+- [Changelog](https://github.com/ContextualWisdomLab/four-pillars/blob/main/CHANGELOG.md)
+- [Technical Requirements](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/TRD.md)
+- [Calculation Rules](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/CALCULATION.md)
+- [Standalone and MSA Modularity](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/MODULARITY.md)
+- [Interpretation Operations](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/NIM.md)
+- [Operations Runbook](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/RUNBOOK.md)
+- [Hourly NVIDIA NIM Product Development](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/HOURLY_NIM_PRODUCT_DEVELOPMENT.md)
+- [APA 7th Standards and Research References](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/standards/REFERENCES.md)
+- [Standards Traceability](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/standards/TRACEABILITY.md)
+- [UML and Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/uml/architecture.md)
+- [Security Policy](https://github.com/ContextualWisdomLab/four-pillars/blob/main/SECURITY.md)
 
 ## Safety
 
