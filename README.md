@@ -87,19 +87,19 @@ The release gate requires exactly 100 percent statement and branch coverage. Hos
 
 ## Documents
 
-- [Root Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/main/ARCHITECTURE.md)
-- [Agent Development Contract](https://github.com/ContextualWisdomLab/four-pillars/blob/main/CLAUDE.md)
-- [Changelog](https://github.com/ContextualWisdomLab/four-pillars/blob/main/CHANGELOG.md)
-- [Technical Requirements](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/TRD.md)
-- [Calculation Rules](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/CALCULATION.md)
-- [Standalone and MSA Modularity](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/technical/MODULARITY.md)
-- [Interpretation Operations](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/NIM.md)
-- [Operations Runbook](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/RUNBOOK.md)
-- [Hourly NVIDIA NIM Product Development](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/operations/HOURLY_NIM_PRODUCT_DEVELOPMENT.md)
-- [APA 7th Standards and Research References](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/standards/REFERENCES.md)
-- [Standards Traceability](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/standards/TRACEABILITY.md)
-- [UML and Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/main/docs/uml/architecture.md)
-- [Security Policy](https://github.com/ContextualWisdomLab/four-pillars/blob/main/SECURITY.md)
+- [Root Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/ARCHITECTURE.md)
+- [Agent Development Contract](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/CLAUDE.md)
+- [Changelog](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/CHANGELOG.md)
+- [Technical Requirements](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/technical/TRD.md)
+- [Calculation Rules](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/technical/CALCULATION.md)
+- [Standalone and MSA Modularity](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/technical/MODULARITY.md)
+- [Interpretation Operations](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/operations/NIM.md)
+- [Operations Runbook](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/operations/RUNBOOK.md)
+- [Hourly NVIDIA NIM Product Development](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/operations/HOURLY_NIM_PRODUCT_DEVELOPMENT.md)
+- [APA 7th Standards and Research References](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/standards/REFERENCES.md)
+- [Standards Traceability](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/standards/TRACEABILITY.md)
+- [UML and Architecture](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/docs/uml/architecture.md)
+- [Security Policy](https://github.com/ContextualWisdomLab/four-pillars/blob/8c6a2fa76af1cb7f6bb7f56ceb4e7ce92d2f7897/SECURITY.md)
 
 ## Safety
 
