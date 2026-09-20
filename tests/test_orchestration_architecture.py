@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from four_pillars.infrastructure.orchestration.contextual_orchestrator import (
-    ContextualOrchestratorClient as InfrastructureClient,
-)
 from four_pillars.contextual_orchestrator import (
     ContextualOrchestratorClient as CompatibilityClient,
+)
+from four_pillars.infrastructure.orchestration.contextual_orchestrator import (
+    ContextualOrchestratorClient as InfrastructureClient,
 )
 
 ROOT = Path(__file__).parents[1]
