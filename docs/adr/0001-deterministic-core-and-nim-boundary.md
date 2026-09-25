@@ -22,3 +22,11 @@ Calendar changes require code review, golden fixtures, and a version increment. 
 - Letting the LLM calculate from birth text was rejected because outputs are nondeterministic and difficult to audit.
 - Embedding prose templates directly in the calculator was rejected because domain arithmetic and editorial policy would become coupled.
 - Quietly selecting one result near a boundary was rejected because uncertainty belongs in the product output.
+
+## Standards
+
+The SHA-256 fingerprint named in this decision is defined by FIPS 180-4 (National Institute of Standards and Technology, 2015).
+
+## References
+
+National Institute of Standards and Technology. (2015). *Secure hash standard (SHS)* (Federal Information Processing Standards Publication 180-4). U.S. Department of Commerce. https://doi.org/10.6028/NIST.FIPS.180-4
